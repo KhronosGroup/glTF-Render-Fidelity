@@ -1164,6 +1164,16 @@
     "downloadModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/Box/glTF-Binary/Box.glb",
     "images": [
       {
+        "name": "3ds Max Arnold Accelerated Viewport",
+        "image": "/images/goldens/khronos-Box/3ds-max-arnold-accelerated-golden.webp",
+        "thumbnail": "/thumbnails/goldens/khronos-Box/3ds-max-arnold-accelerated-golden.thumb.webp"
+      },
+      {
+        "name": "3ds Max Nitrous Viewport",
+        "image": "/images/goldens/khronos-Box/3ds-max-nitrous-golden.webp",
+        "thumbnail": "/thumbnails/goldens/khronos-Box/3ds-max-nitrous-golden.thumb.webp"
+      },
+      {
         "name": "babylon.js",
         "image": "/images/goldens/khronos-Box/babylon-golden.webp",
         "thumbnail": "/thumbnails/goldens/khronos-Box/babylon-golden.thumb.webp"
@@ -3538,6 +3548,16 @@
     },
     "downloadModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/DamagedHelmet/glTF-Binary/DamagedHelmet.glb",
     "images": [
+      {
+        "name": "3ds Max Arnold Accelerated Viewport",
+        "image": "/images/goldens/khronos-DamagedHelmet/3ds-max-arnold-accelerated-golden.webp",
+        "thumbnail": "/thumbnails/goldens/khronos-DamagedHelmet/3ds-max-arnold-accelerated-golden.thumb.webp"
+      },
+      {
+        "name": "3ds Max Nitrous Viewport",
+        "image": "/images/goldens/khronos-DamagedHelmet/3ds-max-nitrous-golden.webp",
+        "thumbnail": "/thumbnails/goldens/khronos-DamagedHelmet/3ds-max-nitrous-golden.thumb.webp"
+      },
       {
         "name": "babylon.js",
         "image": "/images/goldens/khronos-DamagedHelmet/babylon-golden.webp",

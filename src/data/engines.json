@@ -53,5 +53,15 @@
         "name": "RhodoniteTS",
         "label": "RhodoniteTS",
         "description": "RhodoniteTS is a high-performance 3D graphics library based on WebGL2/WebGPU. Written in modern TypeScript, it provides an intuitive API."
+    },
+    "3ds-max-nitrous": {
+        "name": "3ds Max Nitrous Viewport",
+        "label": "3ds Max Nitrous Viewport",
+        "description": "Static captures from the Nitrous viewport in Autodesk 3ds Max on Windows."
+    },
+    "3ds-max-arnold-accelerated": {
+        "name": "3ds Max Arnold Accelerated Viewport",
+        "label": "3ds Max Arnold Accelerated Viewport",
+        "description": "Static captures from the Arnold Accelerated Viewport in Autodesk 3ds Max on Windows."
     }
 }

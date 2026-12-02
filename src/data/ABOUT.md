@@ -43,6 +43,8 @@ The Render Fidelity web site provides users a means to compare the rendering of 
 | [Vulkan RTX Path Tracer](https://github.khronos.org/glTF-Render-Fidelity/engine/VulkanRTXPathTracer) (via [vk_gltf_renderer](https://github.com/nvpro-samples/vk_gltf_renderer)) | Path Tracing | Windows, Linux |
 | [Phasma-Viewer](https://github.khronos.org/glTF-Render-Fidelity/engine/phasma-viewer) | Real-Time | Web |
 | [RhodoniteTS](https://github.khronos.org/glTF-Render-Fidelity/engine/rhodonite) | Real-Time | Web |
+| [3ds Max Nitrous Viewport](https://github.khronos.org/glTF-Render-Fidelity/engine/3ds-max-nitrous) | Real-Time | Windows |
+| [3ds Max Arnold Accelerated Viewport](https://github.khronos.org/glTF-Render-Fidelity/engine/3ds-max-arnold-accelerated) | GPU Path Tracing | Windows |
 
 <br>
 
