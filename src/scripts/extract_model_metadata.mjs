@@ -48,7 +48,9 @@ const official_engine_names = new Map([
   ["blender-cycles","Blender Cycles"],
   ["vk-gltf-renderer", "Vulkan RTX Path Tracer"],
   ["phasma-viewer", "Phasma-Viewer"],
-  ["rhodonite", "RhodoniteTS"]
+  ["rhodonite", "RhodoniteTS"],
+  ["3ds-max-nitrous", "3ds Max Nitrous Viewport"],
+  ["3ds-max-arnold-accelerated", "3ds Max Arnold Accelerated Viewport"]
 ]);
 
 const keep_dict = {
